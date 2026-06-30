@@ -1,0 +1,14 @@
+/Users/oohashishunatsu/Desktop/Summer/1410/34/bin/Debug/net9.0/34
+/Users/oohashishunatsu/Desktop/Summer/1410/34/bin/Debug/net9.0/34.deps.json
+/Users/oohashishunatsu/Desktop/Summer/1410/34/bin/Debug/net9.0/34.runtimeconfig.json
+/Users/oohashishunatsu/Desktop/Summer/1410/34/bin/Debug/net9.0/34.dll
+/Users/oohashishunatsu/Desktop/Summer/1410/34/bin/Debug/net9.0/34.pdb
+/Users/oohashishunatsu/Desktop/Summer/1410/34/obj/Debug/net9.0/34.GeneratedMSBuildEditorConfig.editorconfig
+/Users/oohashishunatsu/Desktop/Summer/1410/34/obj/Debug/net9.0/34.AssemblyInfoInputs.cache
+/Users/oohashishunatsu/Desktop/Summer/1410/34/obj/Debug/net9.0/34.AssemblyInfo.cs
+/Users/oohashishunatsu/Desktop/Summer/1410/34/obj/Debug/net9.0/34.csproj.CoreCompileInputs.cache
+/Users/oohashishunatsu/Desktop/Summer/1410/34/obj/Debug/net9.0/34.dll
+/Users/oohashishunatsu/Desktop/Summer/1410/34/obj/Debug/net9.0/refint/34.dll
+/Users/oohashishunatsu/Desktop/Summer/1410/34/obj/Debug/net9.0/34.pdb
+/Users/oohashishunatsu/Desktop/Summer/1410/34/obj/Debug/net9.0/34.genruntimeconfig.cache
+/Users/oohashishunatsu/Desktop/Summer/1410/34/obj/Debug/net9.0/ref/34.dll
